@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green API Demo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Green API Demo</h1>
+      <p>WhatsApp Business API Client</p>
+    </header>
+
+    <main class="layout">
+      <!-- Left Column -->
+      <div class="left-column">
+        <div class="section">
+          <h2>Параметры подключения</h2>
+          <div class="form-group">
+            <label for="idInstance">ID Instance:</label>
+            <input type="text" id="idInstance" class="input" placeholder="Введите ID Instance">
+          </div>
+          <div class="form-group">
+            <label for="apiTokenInstance">API Token Instance:</label>
+            <input type="text" id="apiTokenInstance" class="input" placeholder="Введите API Token">
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Управление сессией</h2>
+          <button id="getSessionsBtn" class="btn btn-full">getSessions</button>
+          <button id="getStateInstanceBtn" class="btn btn-full">getStateInstance</button>
+        </div>
+
+        <div class="section">
+          <h2>Отправить сообщение</h2>
+          <div class="form-group">
+            <label for="chatId1">ID чата:</label>
+            <input type="text" id="chatId1" class="input" placeholder="Например: 79991234567@c.us">
+          </div>
+          <div class="form-group">
+            <label for="messageText">Текст сообщения:</label>
+            <textarea id="messageText" class="input input-textarea" placeholder="Введите текст сообщения"></textarea>
+          </div>
+          <button id="sendMessageBtn" class="btn btn-full">sendMessage</button>
+        </div>
+
+        <div class="section">
+          <h2>Отправить файл</h2>
+          <div class="form-group">
+            <label for="chatId2">ID чата:</label>
+            <input type="text" id="chatId2" class="input" placeholder="Например: 79991234567@c.us">
+          </div>
+          <div class="form-group">
+            <label for="fileUrl">URL файла:</label>
+            <input type="text" id="fileUrl" class="input" placeholder="https://example.com/file.pdf">
+          </div>
+          <button id="sendFileByUrlBtn" class="btn btn-full">sendFileByUrl</button>
+        </div>
+
+        <div class="section">
+          <h2>Получить настройки</h2>
+          <button id="getSettingsBtn" class="btn btn-full">getSettings</button>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="right-column">
+        <h2>Ответ API</h2>
+        <div id="responseOutput" class="response-output"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
